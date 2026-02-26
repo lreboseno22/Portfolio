@@ -1,0 +1,14 @@
+.base { 
+    font-weight: 800;
+    font-size: 74px;
+    line-height: 1.1;
+    letter-spacing: -3%;
+}
+
+.orange {
+    color: var(--color-brand-orange);
+}
+
+.white {
+    color: var(--color-text-high);
+}
