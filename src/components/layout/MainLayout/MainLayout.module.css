@@ -1,0 +1,19 @@
+.surface {
+    background-color: var(--color-surface);
+    min-height: 100vh;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.contentBox {
+    background-color: var(--color-bg-deep);
+    width: 100%;
+    max-width: 1200px;
+    border-radius: var(--radius-md);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-section);
+}
+
